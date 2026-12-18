@@ -5,8 +5,15 @@
 **A curated collection of beautiful, community-crafted icons for [ArchiveTune](https://github.com/koiverse)**
 
 [![Icons](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Frukamori%2FArchiveTuneIconPack%2Fmain%2Fmetadata.json&query=%24.length&label=Icons&color=blueviolet&style=for-the-badge)](#icon-gallery)
-[![Contributors](https://img.shields.io/badge/Contributors-4-orange?style=for-the-badge)](#contributors)
+[![Contributors](https://img.shields.io/badge/Contributors-5-orange?style=for-the-badge)](#contributors)
 [![License](https://img.shields.io/badge/License-Community-green?style=for-the-badge)](#license)
+[![Website](https://img.shields.io/badge/Icons_Website-Live-00b8d9?style=for-the-badge)](https://am-abdulmueed.me/archivetune-brand/)
+
+<a href="https://am-abdulmueed.me/archivetune-brand/">
+  <img src="ArchiveTune-icons-sheet.png" alt="All ArchiveTune icons" width="100%">
+</a>
+
+🌐 **Icons website live:** [ArchiveTune Icon Kit](https://am-abdulmueed.me/archivetune-brand/)
 
 </div>
 
@@ -17,6 +24,8 @@
 **ArchiveTune Icon Pack** is an open, community-driven collection of custom icons designed for ArchiveTune. Every icon in this pack is crafted by a talented member of the community — each one unique, expressive, and made with care.
 
 Whether you're looking for a sleek aesthetic, a festive vibe, or a bold neon style, there's something here for everyone. Have your own design? **Contributions are welcome!**
+
+Browse every icon, with live and static previews and one-click downloads, on the website: **[am-abdulmueed.me/archivetune-brand](https://am-abdulmueed.me/archivetune-brand/)**.
 
 ---
 
@@ -83,5 +92,7 @@ Creative Commons Attribution-ShareAlike 4.0 International license
 <div align="center">
 
 Made with ❤️ by the **ArchiveTune Community**
+
+Designed by am-abdulmueed
 
 </div>
