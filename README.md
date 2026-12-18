@@ -92,7 +92,4 @@ Creative Commons Attribution-ShareAlike 4.0 International license
 <div align="center">
 
 Made with ❤️ by the **ArchiveTune Community**
-
-Designed by am-abdulmueed
-
 </div>
